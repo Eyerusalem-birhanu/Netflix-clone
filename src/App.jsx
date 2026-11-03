@@ -1,17 +1,15 @@
 import { useState } from 'react'
-
+import DisplayRow from "./Components/DisplayRow/DisplayRow";
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+  // const [count, setCount] = useState(0)
 
   return (
     <>
-      <h1>Delete this heading !!</h1>
-
-
+      <DisplayRow />
     </>
-  )
+  );
 }
 
 export default App
