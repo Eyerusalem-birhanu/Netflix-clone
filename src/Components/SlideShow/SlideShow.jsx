@@ -1,25 +1,24 @@
-import React from "react";
-import styles from "./SlideShow.module.css";
-import MovieCard from "../MovieCards/MovieCards";
+import style from "./SlideShow.module.css";
+import MovieCard from "../MovieCards/MovieCards"
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/navigation";
 import { Navigation } from "swiper/modules";
 
-function SlideShow({ title, movies }) {
+const SlideShow = ({ title, movies }) => {
   return (
     <div>
-      <h2 className={styles.title}>{title}</h2>
-      <div className={styles.Row}>
+      <h2 className={style.title}>{title}</h2>
+      <div className={style.Row}>
         <Swiper
-        modules={[Navigation]}
-        navigation
-        spaceBetween={10}
-        slidesPerView={5.8}
+          modules={[Navigation]}
+          navigation
+          spaceBetween={10}
+          slidesPerView={4}
         >
           {movies?.map((movie) => (
-            <SwiperSlide key={movie.id}> 
+            <SwiperSlide key={movie.id}>
               <MovieCard movie={movie} />
             </SwiperSlide>
           ))}
@@ -27,6 +26,6 @@ function SlideShow({ title, movies }) {
       </div>
     </div>
   );
-}
+};
 
 export default SlideShow;

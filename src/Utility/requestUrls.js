@@ -11,5 +11,3 @@ const requests = {
   fetchDocumentaries: `/discover/movie?api_key=${API_KEY}&with_genres=99`,
 };
 export default requests;
-
-// https://api.themoviedb.org/3/trending/all/week?api_key=df085a6fe1166a3686852c08d8adec78&language=en-US
