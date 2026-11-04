@@ -1,17 +1,14 @@
-import { useState } from 'react'
+import { useState } from "react";
 
-import './App.css'
+import "./App.css";
+import Banner from "./components/banner/Banner";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-      <h1>Delete this heading !!</h1>
-
-
+      <Banner />
     </>
-  )
+  );
 }
 
-export default App
+export default App;
