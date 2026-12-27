@@ -4,7 +4,7 @@ import './App.css'
 import Footer from './Components/Footer/Footer'
 
 import DisplayRow from "./Components/DisplayRow/DisplayRow";
-import Banner from './Components/banner/Banner';
+import Banner from './components/banner/Banner';
 import Header from './Components/Header/Header';
 
 function App() {
